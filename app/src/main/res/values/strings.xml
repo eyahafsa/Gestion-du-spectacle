@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Gestion de Spectacle</string>
+    <string name="back_button">Retour</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="login">Se connecter</string>
+    <string name="forgot_password">Mot de passe oublié ?</string>
+    <string name="create_account">Créer un compte</string>
+    <!-- Pour SignUp -->
+    <style name="ClickableText" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">#6200EE</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+
+    <string name="full_name">Nom complet</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="sign_up">S\'inscrire</string>
+    <string name="already_have_account">Déjà un compte? Se connecter</string>
+    <string name="back">Retour</string>
+
+    <string name="search_hint">Rechercher un spectacle...</string>
+    <string name="filter_title">Titre</string>
+    <string name="filter_date">Date</string>
+    <string name="filter_location">Lieu</string>
+    <string name="filter_city">Ville</string>
+    <string name="empty_state">Aucun spectacle trouvé\nEssayez de modifier vos critères</string>
+    <string name="website">Site web</string>
+    <string name="map">Localisation</string>
+    <string name="book">Réserver</string>
+
+    <style name="ExpandedAppBar" parent="@android:style/TextAppearance">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="CollapsedAppBar" parent="@android:style/TextAppearance.Medium">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="ChipTextAppearance" parent="TextAppearance.MaterialComponents.Chip">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

@@ -1,0 +1,31 @@
+<animated-selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- État pressé -->
+    <item android:id="@+id/state_pressed" android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#4527A0"/>
+            <corners android:radius="28dp"/>
+        </shape>
+    </item>
+
+    <!-- État par défaut -->
+    <item android:id="@+id/state_default">
+        <shape android:shape="rectangle">
+            <solid android:color="#56467E"/>
+            <corners android:radius="28dp"/>
+        </shape>
+    </item>
+
+    <!-- Transition de l'état par défaut à pressé -->
+    <transition
+        android:fromId="@id/state_default"
+        android:toId="@id/state_pressed">
+        <animation android:duration="100"/>
+    </transition>
+
+    <!-- Transition de l'état pressé à par défaut -->
+    <transition
+        android:fromId="@id/state_pressed"
+        android:toId="@id/state_default">
+        <animation android:duration="100"/>
+    </transition>
+</animated-selector>

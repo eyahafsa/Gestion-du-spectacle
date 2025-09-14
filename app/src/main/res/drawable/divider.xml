@@ -1,0 +1,14 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="1dp"/>
+            <solid android:color="#E0E0E0"/>
+
+            <!-- Optionnel : pour un effet de gradient -->
+            <gradient
+                android:startColor="#E0E0E0"
+                android:endColor="#E0E0E0"
+                android:angle="0"/>
+        </shape>
+    </item>
+</layer-list>

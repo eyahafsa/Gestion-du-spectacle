@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs de base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_alpha90">#E6FFFFFF</color>
+    <color name="white_alpha70">#B3FFFFFF</color>
+
+    <!-- Palette de couleurs principale -->
+    <color name="purple_light">#BB86FC</color>
+    <color name="purple_dark">#3700B3</color>
+    <color name="purple_mid">#6200EE</color>
+    <color name="purple_500">#6200EE</color>
+
+    <!-- Couleurs de texte -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="gray_dark">#212121</color>
+
+    <!-- Arrière-plans -->
+    <color name="background">#FAFAFA</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Éléments d'interface -->
+    <color name="divider">#1E000000</color>
+    <color name="chip_state_color">#7A7979</color>
+
+    <!-- Couleurs des catégories -->
+    <color name="premium_color">#FFD700</color>  <!-- Or -->
+    <color name="standard_color">#C0C0C0</color> <!-- Argent -->
+    <color name="economy_color">#CD7F32</color>  <!-- Bronze -->
+
+    <!-- Couleurs d'état (optionnelles) -->
+    <color name="error_color">#B00020</color>
+    <color name="success_color">#00C853</color>
+</resources>
